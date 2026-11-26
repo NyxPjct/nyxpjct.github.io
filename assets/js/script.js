@@ -10,11 +10,10 @@
   /* ---------- 0. Configuração ---------- */
   var CONFIG = {
     // Formulário de contato: cole aqui o endpoint do Formspree (ex.: https://formspree.io/f/abcdwxyz).
-    // Vazio = o formulário valida e sugere o LinkedIn, sem enviar nada.
+    // Vazio = o formulário valida e sugere o Instagram, sem enviar nada.
     formEndpoint: 'https://formspree.io/f/mwlokobn',
     github: 'https://github.com/NyxPjct',
     links: {
-      linkedin: 'https://www.linkedin.com/in/manoela-fasanello-b0a9b6273/',
       github: 'https://github.com/NyxPjct',
       instagram: 'https://www.instagram.com/nyxprojectr',
       tiktok: 'https://www.tiktok.com/@manufsnl',
@@ -42,9 +41,10 @@
   "gh_updated": "atualizado",
   "f_invalid": "Confira os campos destacados: nome, um e-mail válido e a mensagem.",
   "f_notyet": "O envio pelo formulário ainda está sendo configurado. Enquanto isso, fale comigo pelo",
+  "term_formlink": "abrir o formulário de contato",
   "f_sending": "Enviando…",
   "f_ok": "Mensagem enviada! Respondo em breve.",
-  "f_err": "Não consegui enviar agora. Tente de novo ou me chame no LinkedIn.",
+  "f_err": "Não consegui enviar agora. Tente de novo ou me chame no Instagram.",
   "pal_sec": "seção",
   "pal_link": "link",
   "pal_act": "ação",
@@ -71,7 +71,7 @@
   "term_thm": "ATHOS · Top 15% · nível 8 · 44 salas · 7 badges · 4.129 pontos\ntrilha atual: Jr Penetration Tester",
   "term_about": "Curso Defesa Cibernética na Estácio, desenvolvo apps e estudo segurança ofensiva. No Nyx Project publico conteúdo de segurança e divulgo meus apps.",
   "term_nofile": ": arquivo não encontrado",
-  "term_openuse": "uso: open dailyapp | drawsketch | marketai | honeymoney | github | linkedin | tryhackme | instagram | tiktok | x",
+  "term_openuse": "uso: open dailyapp | drawsketch | marketai | honeymoney | github | tryhackme | instagram | tiktok | x",
   "term_opening": "abrindo ",
   "term_sudo1": "[sudo] senha para recrutadora: ********",
   "term_sudo2": "acesso concedido. o caminho mais rápido é este:",
@@ -106,9 +106,10 @@
   "gh_updated": "updated",
   "f_invalid": "Please check the highlighted fields: name, a valid email and your message.",
   "f_notyet": "The contact form is still being set up. In the meantime, reach me on",
+  "term_formlink": "open the contact form",
   "f_sending": "Sending…",
   "f_ok": "Message sent! I will reply soon.",
-  "f_err": "I could not send it right now. Please try again or reach me on LinkedIn.",
+  "f_err": "I could not send it right now. Please try again or reach me on Instagram.",
   "pal_sec": "section",
   "pal_link": "link",
   "pal_act": "action",
@@ -194,7 +195,7 @@
   "term_thm": "ATHOS · Top 15% · level 8 · 44 rooms · 7 badges · 4,129 points\ncurrent path: Jr Penetration Tester",
   "term_about": "I study Cyber Defense at Estácio, build apps and study offensive security. On Nyx Project I share security content and showcase my apps.",
   "term_nofile": ": no such file",
-  "term_openuse": "usage: open dailyapp | drawsketch | marketai | honeymoney | github | linkedin | tryhackme | instagram | tiktok | x",
+  "term_openuse": "usage: open dailyapp | drawsketch | marketai | honeymoney | github | tryhackme | instagram | tiktok | x",
   "term_opening": "opening ",
   "term_sudo1": "[sudo] password for recruiter: ********",
   "term_sudo2": "access granted. fastest route:",
@@ -774,7 +775,7 @@
     function link(label, href, text, after) {
       var d = document.createElement('div');
       if (label) { var s = document.createElement('span'); s.className = 't-dim'; s.textContent = label; d.appendChild(s); }
-      var a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text; d.appendChild(a);
+      var a = document.createElement('a'); a.href = href; if (href.charAt(0) !== '#') { a.target = '_blank'; a.rel = 'noopener'; } a.textContent = text; d.appendChild(a);
       if (after) d.appendChild(document.createTextNode(after));
       out.appendChild(d); scroll();
     }
@@ -787,14 +788,14 @@
       else if (c === 'projects') { line(TT('proj'), 't-dim'); PROJ.forEach(function (p) { link('', CONFIG.github + '/' + p[0], p[0], pad('', 13 - p[0].length) + p[1]); }); line(TT('more'), 't-dim'); }
       else if (c === 'ls') line(TT('ls'), 't-mut');
       else if (c === 'stack') TT('stack').split('|').forEach(function (s) { var x = s.split('='); line(pad(x[0], 12) + x[1], 't-mut'); });
-      else if (c === 'contact') { link(pad('linkedin', 11), CONFIG.links.linkedin, 'manoela-fasanello'); link(pad('github', 11), CONFIG.links.github, 'NyxPjct'); link(pad('instagram', 11), CONFIG.links.instagram, '@nyxprojectr'); link(pad('tiktok', 11), CONFIG.links.tiktok, '@manufsnl'); link(pad('x', 11), CONFIG.links.x, '@athosmanuf'); link(pad('tryhackme', 11), CONFIG.links.tryhackme, 'ATHOS'); }
+      else if (c === 'contact') { link(pad('github', 11), CONFIG.links.github, 'NyxPjct'); link(pad('instagram', 11), CONFIG.links.instagram, '@nyxprojectr'); link(pad('tiktok', 11), CONFIG.links.tiktok, '@manufsnl'); link(pad('x', 11), CONFIG.links.x, '@athosmanuf'); link(pad('tryhackme', 11), CONFIG.links.tryhackme, 'ATHOS'); }
       else if (c === 'tryhackme') { line(TT('thm'), 't-mut'); link('', CONFIG.links.tryhackme, 'tryhackme.com/p/ATHOS'); }
       else if (c === 'cat') { var f = { 'foco.txt': 'focus', 'focus.txt': 'focus', 'sobre.txt': 'about', 'about.txt': 'about' }[arg]; if (f) line(TT(f), 't-mut'); else line('cat: ' + (arg || '?') + TT('nofile'), 't-err'); }
       else if (c === 'about') line(TT('about'), 't-mut');
       else if (c === 'open') { var tg = arg.replace(/\s+/g, ''); if (!tg || !(CONFIG.apps[tg] || CONFIG.links[tg])) line(TT('openuse'), 't-mut'); else { line(TT('opening') + tg + ' ...', 't-ok'); setTimeout(function () { go(tg); }, 250); } }
       else if (c === 'lang') { if (arg === 'en' || arg === 'pt') setLang(arg); else line('lang: pt | en', 't-err'); }
       else if (c === 'clear' || c === 'cls') out.innerHTML = '';
-      else if (c === 'sudo') { if (/hire/.test(arg)) { line(TT('sudo1'), 't-dim'); line(TT('sudo2'), 't-ok'); link('', CONFIG.links.linkedin, 'linkedin.com/in/manoela-fasanello'); } else line(TT('sudono'), 't-err'); }
+      else if (c === 'sudo') { if (/hire/.test(arg)) { line(TT('sudo1'), 't-dim'); line(TT('sudo2'), 't-ok'); link('', '#contato', t('term_formlink')); } else line(TT('sudono'), 't-err'); }
       else if (c === 'nmap') TT('nmap').split('|').forEach(function (x, i, a) { line(x, i === a.length - 1 ? 't-acc' : 't-mut'); });
       else if (c === 'exit' || c === 'quit') line(TT('exit'), 't-mut');
       else if (c === 'echo') line(cmd.slice(5), 't-mut');
@@ -938,7 +939,7 @@
       if (form.elements._gotcha.value) return;                      // robô de spam
       if (!CONFIG.formEndpoint) {                                    // envio ainda não configurado
         status.className = 'form-status'; status.textContent = t('f_notyet') + ' ';
-        var a = document.createElement('a'); a.href = CONFIG.links.linkedin; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'LinkedIn'; status.appendChild(a);
+        var a = document.createElement('a'); a.href = CONFIG.links.instagram; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Instagram'; status.appendChild(a);
         return;
       }
       btn.disabled = true; say(t('f_sending'));
@@ -959,7 +960,7 @@
         out.push({ label: t(s[0]), hint: t('pal_sec'), run: function () { var el = $(s[1]); if (el) el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); } });
       });
       Object.keys(CONFIG.apps).forEach(function (k) { out.push({ label: CONFIG.apps[k], hint: 'case', run: function () { go(k); } }); });
-      [['GitHub', 'github'], ['LinkedIn', 'linkedin'], ['TryHackMe', 'tryhackme'], ['Instagram', 'instagram'], ['TikTok', 'tiktok'], ['X', 'x']].forEach(function (x) { out.push({ label: x[0], hint: t('pal_link'), run: function () { go(x[1]); } }); });
+      [['GitHub', 'github'], ['TryHackMe', 'tryhackme'], ['Instagram', 'instagram'], ['TikTok', 'tiktok'], ['X', 'x']].forEach(function (x) { out.push({ label: x[0], hint: t('pal_link'), run: function () { go(x[1]); } }); });
       out.push({ label: t('pal_lang'), hint: t('pal_act'), run: function () { setLang(lang() === 'pt' ? 'en' : 'pt'); } });
       out.push({ label: t('pal_term'), hint: t('pal_act'), run: function () { var i = $('.term-in'); if (i) { i.scrollIntoView({ block: 'center', behavior: RM ? 'auto' : 'smooth' }); setTimeout(function () { i.focus({ preventScroll: true }); }, RM ? 0 : 450); } } });
       return out;
