@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Nyx Project · Manoela Fasanello — script.js
+   Nyx Project R — script.js
    Sem dependências além do GSAP + ScrollTrigger (hospedados no próprio site).
    Módulos: idiomas · navbar · digitação · canvas · terminal · GSAP · cards ·
             GitHub ao vivo · TryHackMe · formulário · busca rápida · estatísticas
@@ -34,8 +34,8 @@
   /* ---------- 1. Idiomas (PT padrão no HTML, EN pelo dicionário) ---------- */
   var I18N = {
  "pt": {
-  "meta_title": "Manoela Fasanello — App Developer & Cybersecurity · Nyx Project",
-  "meta_desc": "Portfólio de Manoela Fasanello: desenvolvimento de apps para celular, web e desktop, e cibersegurança com foco em pentest de aplicações web.",
+  "meta_title": "Nyx Project R — App Developer & Cybersecurity",
+  "meta_desc": "Portfólio do Nyx Project R: desenvolvimento de apps para celular, web e desktop, e cibersegurança com foco em pentest de aplicações web.",
   "menu_open": "Abrir menu",
   "menu_close": "Fechar menu",
   "gh_updated": "atualizado",
@@ -61,7 +61,7 @@
   "nav_skills": "Habilidades",
   "nav_contact": "Contato",
   "term_help": "help=lista os comandos|whoami=quem sou eu|projetos=meus apps|stack=tecnologias que uso|contato=onde me encontrar|tryhackme=meu perfil no TryHackMe|open <nome>=abre um app ou perfil|lang en=switch to English|clear=limpa o terminal",
-  "term_who": "Manoela Fasanello\ndesenvolvedora de apps · cibersegurança · pentest de aplicações web",
+  "term_who": "Nyx Project R\ndesenvolvedora de apps · cibersegurança · pentest de aplicações web",
   "term_focuscmd": "cat foco.txt",
   "term_focus": "apps · pentest de aplicações web",
   "term_proj": "apps com o código no GitHub:",
@@ -75,7 +75,7 @@
   "term_opening": "abrindo ",
   "term_sudo1": "[sudo] senha para recrutadora: ********",
   "term_sudo2": "acesso concedido. o caminho mais rápido é este:",
-  "term_sudono": "permissão negada. tente: sudo hire manoela",
+  "term_sudono": "permissão negada. tente: sudo hire nyx",
   "term_nmap": "Starting Nmap em nyxpjct.github.io ...|PORT     STATE  SERVICE|443/tcp  open   https|80/tcp   open   http → redireciona para 443|nada além do necessário por aqui. boa tentativa ;)",
   "term_exit": "não dá pra sair tão fácil assim. que tal: contato ;)",
   "term_nf": "comando não encontrado: ",
@@ -99,8 +99,8 @@
   "st3_p": "Encryption, authentication and hardening from the first line of code.",
   "st4_k": "signature",
   "st4_p": "Where I ship my apps and security content.",
-  "meta_title": "Manoela Fasanello — App Developer & Cybersecurity · Nyx Project",
-  "meta_desc": "Portfolio of Manoela Fasanello: mobile, web and desktop app development, and cybersecurity focused on web application pentesting.",
+  "meta_title": "Nyx Project R — App Developer & Cybersecurity",
+  "meta_desc": "Portfolio of Nyx Project R: mobile, web and desktop app development, and cybersecurity focused on web application pentesting.",
   "menu_open": "Open menu",
   "menu_close": "Close menu",
   "gh_updated": "updated",
@@ -181,11 +181,11 @@
   "f_email": "Email",
   "f_msg": "Message",
   "f_send": "Send message",
-  "footer_tag": "Apps and cybersecurity, by Manoela Fasanello.",
+  "footer_tag": "Apps and cybersecurity, by Nyx Project R.",
   "footer_nav": "Footer",
   "seal": "strict CSP · no cookies · anonymous stats",
   "term_help": "help=list commands|whoami=who I am|projects=my apps|stack=tech I use|contact=where to find me|tryhackme=my TryHackMe profile|open <name>=opens an app or profile|lang pt=mudar para português|clear=clear the terminal",
-  "term_who": "Manoela Fasanello\napp developer · cybersecurity · web app pentesting",
+  "term_who": "Nyx Project R\napp developer · cybersecurity · web app pentesting",
   "term_focuscmd": "cat focus.txt",
   "term_focus": "apps · web app pentesting",
   "term_proj": "apps with source code on GitHub:",
@@ -199,7 +199,7 @@
   "term_opening": "opening ",
   "term_sudo1": "[sudo] password for recruiter: ********",
   "term_sudo2": "access granted. fastest route:",
-  "term_sudono": "permission denied. try: sudo hire manoela",
+  "term_sudono": "permission denied. try: sudo hire nyx",
   "term_nmap": "Starting Nmap on nyxpjct.github.io ...|PORT     STATE  SERVICE|443/tcp  open   https|80/tcp   open   http → redirects to 443|nothing more than needed here. nice try ;)",
   "term_exit": "it is not that easy to leave. how about: contact ;)",
   "term_nf": "command not found: ",

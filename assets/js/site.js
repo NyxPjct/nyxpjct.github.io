@@ -1,4 +1,4 @@
-/* Manoela Fasanello · nyxpjct.github.io */
+/* Nyx Project R · nyxpjct.github.io */
 (function(){
   var RM = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   var HOVER = !!(window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches);
@@ -10,13 +10,13 @@
       hint:'dica: digite help e aperte Enter',
       nf:'comando não encontrado: ', nf2:' (digite help)',
       help:[['help','lista os comandos'],['whoami','quem sou eu'],['projetos','meus apps'],['stack','tecnologias que uso'],['contato','onde me encontrar'],['tryhackme','meu perfil no TryHackMe'],['open <nome>','abre um app ou perfil'],['lang en','switch to English'],['clear','limpa o terminal']],
-      who:'Manoela Fasanello\ndesenvolvedora de apps · cybersecurity · pentest de aplicações web',
+      who:'Nyx Project R\ndesenvolvedora de apps · cybersecurity · pentest de aplicações web',
       focusCmd:'cat foco.txt', focus:'apps · pentest de aplicações web',
       proj:'apps com o código no GitHub:', more:'+ app secreto (2027) e jogo de plataforma (em desenvolvimento)',
       stack:[['linguagens','TypeScript, JavaScript, Python'],['apps','React, Next.js, Vite, Capacitor, Electron'],['back-end','FastAPI, PostgreSQL, Supabase'],['qualidade','Playwright, GitHub Actions, Docker']],
       thm:'ATHOS · Top 15% · nível 8 · 44 salas · 7 badges · 4.129 pontos\ntrilha atual: Jr Penetration Tester',
       sudo:['[sudo] senha para recrutadora: ********','acesso concedido. o caminho mais rápido é este:'],
-      sudoNo:'permissão negada. tente: sudo hire manoela',
+      sudoNo:'permissão negada. tente: sudo hire nyx',
       nmap:['Starting Nmap em nyxpjct.github.io ...','PORT     STATE  SERVICE','443/tcp  open   https','80/tcp   open   http → redireciona para 443','nada além do necessário por aqui. boa tentativa ;)'],
       exit:'não dá pra sair tão fácil assim. que tal: contato ;)',
       ls:'dailyapp/  drawsketch/  marketai/  honeymoney/  sobre.txt  foco.txt',
@@ -28,13 +28,13 @@
       hint:'tip: type help and press Enter',
       nf:'command not found: ', nf2:' (type help)',
       help:[['help','list commands'],['whoami','who I am'],['projects','my apps'],['stack','tech I use'],['contact','where to find me'],['tryhackme','my TryHackMe profile'],['open <name>','opens an app or profile'],['lang pt','mudar para português'],['clear','clear the terminal']],
-      who:'Manoela Fasanello\napp developer · cybersecurity · web app pentesting',
+      who:'Nyx Project R\napp developer · cybersecurity · web app pentesting',
       focusCmd:'cat focus.txt', focus:'apps · web app pentesting',
       proj:'apps with source code on GitHub:', more:'+ a secret app (2027) and a platform game (in development)',
       stack:[['languages','TypeScript, JavaScript, Python'],['apps','React, Next.js, Vite, Capacitor, Electron'],['back-end','FastAPI, PostgreSQL, Supabase'],['quality','Playwright, GitHub Actions, Docker']],
       thm:'ATHOS · Top 15% · level 8 · 44 rooms · 7 badges · 4,129 points\ncurrent path: Jr Penetration Tester',
       sudo:['[sudo] password for recruiter: ********','access granted. fastest route:'],
-      sudoNo:'permission denied. try: sudo hire manoela',
+      sudoNo:'permission denied. try: sudo hire nyx',
       nmap:['Starting Nmap on nyxpjct.github.io ...','PORT     STATE  SERVICE','443/tcp  open   https','80/tcp   open   http → redirects to 443','nothing more than needed here. nice try ;)'],
       exit:'it is not that easy to leave. how about: contact ;)',
       ls:'dailyapp/  drawsketch/  marketai/  honeymoney/  about.txt  focus.txt',
