@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nyxpjct.github.io/</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://nyxpjct.github.io/cases/dailyapp.html</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://nyxpjct.github.io/cases/drawsketch.html</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://nyxpjct.github.io/cases/marketai.html</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://nyxpjct.github.io/cases/honeymoney.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://nyxpjct.github.io/</loc></url>
+  <url><loc>https://nyxpjct.github.io/projetos/dailyapp/</loc></url>
+  <url><loc>https://nyxpjct.github.io/projetos/drawsketch/</loc></url>
+  <url><loc>https://nyxpjct.github.io/projetos/marketai/</loc></url>
+  <url><loc>https://nyxpjct.github.io/projetos/honeymoney/</loc></url>
+  <url><loc>https://nyxpjct.github.io/projetos/atlas-da-mente/</loc></url>
+  <url><loc>https://nyxpjct.github.io/projetos/laboratorio/</loc></url>
 </urlset>

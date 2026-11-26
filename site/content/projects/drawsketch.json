@@ -1,0 +1,207 @@
+{
+  "slug": "drawsketch",
+  "status": "pronto",
+  "featured": false,
+  "order": 2,
+  "name": "DrawSketch",
+  "area": "desenvolvimento",
+  "accent": "#c084fc",
+  "version": "v0.5.1",
+  "license": "",
+  "platforms": {
+    "pt": "Web · Windows · macOS · Linux · Android · iOS",
+    "en": "Web · Windows · macOS · Linux · Android · iOS"
+  },
+  "cover": "assets/projects/drawsketch.webp",
+  "cover_alt": {
+    "pt": "Biblioteca de pincéis no desktop",
+    "en": "Brush library on desktop"
+  },
+  "summary": {
+    "pt": "Um estúdio de desenho pessoal para computador, tablet e celular.",
+    "en": "A personal drawing studio for desktop, tablet and phone."
+  },
+  "technologies": [
+    "JavaScript",
+    "Canvas 2D",
+    "Vite",
+    "Electron",
+    "electron-builder",
+    "Capacitor",
+    "Android",
+    "iOS",
+    "Playwright",
+    "GitHub Actions"
+  ],
+  "context": {
+    "pt": "O DrawSketch é um estúdio de desenho com pincéis expressivos, camadas, máscaras não destrutivas e gravação de timelapse. Feito em JavaScript com Canvas 2D e Vite, ele roda no navegador, instala como app offline e tem versões nativas com Electron (Windows, macOS e Linux) e Capacitor (Android, iPhone e iPad). Não precisa de conta, chave de API nem servidor: as artes ficam no seu aparelho.",
+    "en": "DrawSketch is a drawing studio with expressive brushes, layers, non-destructive masks and timelapse recording. Built in JavaScript with Canvas 2D and Vite, it runs in the browser, installs as an offline app and has native builds with Electron (Windows, macOS and Linux) and Capacitor (Android, iPhone and iPad). No account, API key or server is needed: your artwork stays on your device."
+  },
+  "problem": {
+    "pt": "Quem desenha em mais de um aparelho costuma depender de apps pagos, de conta online ou de um programa diferente para cada sistema.",
+    "en": "People who draw on more than one device often depend on paid apps, an online account or a different program for each system."
+  },
+  "contribution": {
+    "pt": "Projeto meu, do início ao fim: concepção, interface, arquitetura, segurança, testes e publicação das versões.",
+    "en": "My own project, end to end: concept, interface, architecture, security, tests and release publishing."
+  },
+  "architecture": [
+    {
+      "label": {
+        "pt": "Motor",
+        "en": "Engine"
+      },
+      "detail": {
+        "pt": "Canvas 2D em JavaScript (Vite)",
+        "en": "Canvas 2D in JavaScript (Vite)"
+      }
+    },
+    {
+      "label": {
+        "pt": "Dados",
+        "en": "Data"
+      },
+      "detail": {
+        "pt": "Salvamento automático no IndexedDB",
+        "en": "Automatic saving to IndexedDB"
+      }
+    },
+    {
+      "label": {
+        "pt": "Desktop",
+        "en": "Desktop"
+      },
+      "detail": {
+        "pt": "Electron: Windows, macOS e Linux",
+        "en": "Electron: Windows, macOS and Linux"
+      }
+    },
+    {
+      "label": {
+        "pt": "Mobile",
+        "en": "Mobile"
+      },
+      "detail": {
+        "pt": "Capacitor: Android, iPhone e iPad",
+        "en": "Capacitor: Android, iPhone and iPad"
+      }
+    }
+  ],
+  "features": {
+    "pt": [
+      "Oito pincéis com motores de traço diferentes: grafite, caneta, marcador, aquarela, aerógrafo, carvão, cerdas e pixel",
+      "Pressão e inclinação da caneta, estabilização e presets salvos",
+      "Camadas com máscaras, recorte, grupos e modos de mesclagem",
+      "Seleções, simetria, formas e navegador do canvas com rotação",
+      "Gestos de toque: pinça para zoom, rotação e dois dedos para desfazer",
+      "Timelapse exportável em 6, 12 ou 24 FPS e histórico de até 12 versões por canvas"
+    ],
+    "en": [
+      "Eight brushes with different stroke engines: graphite, pen, marker, watercolor, airbrush, charcoal, bristle and pixel",
+      "Pen pressure and tilt, stabilization and saved presets",
+      "Layers with masks, clipping, groups and blend modes",
+      "Selections, symmetry, shapes and a canvas navigator with rotation",
+      "Touch gestures: pinch to zoom, rotate and two-finger undo",
+      "Timelapse export at 6, 12 or 24 FPS and up to 12 saved versions per canvas"
+    ]
+  },
+  "decisions": {
+    "pt": [
+      "Nenhuma conta, chave de API ou backend: as artes nunca saem do aparelho",
+      "Salvamento automático no IndexedDB, com recuperação depois de recarregar a página",
+      "Funciona offline depois do primeiro acesso",
+      "Importações limitadas a 100 MB por arquivo"
+    ],
+    "en": [
+      "No account, API key or backend: artwork never leaves the device",
+      "Automatic saving to IndexedDB, with recovery after reloading the page",
+      "Works offline after the first visit",
+      "Imports limited to 100 MB per file"
+    ]
+  },
+  "media": [
+    {
+      "src": "assets/cases/drawsketch-1.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Biblioteca de pincéis no desktop",
+        "en": "Brush library on desktop"
+      }
+    },
+    {
+      "src": "assets/cases/drawsketch-2.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Layout para tablet",
+        "en": "Tablet layout"
+      }
+    },
+    {
+      "src": "assets/cases/drawsketch-3.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Canvas no celular",
+        "en": "Phone canvas"
+      }
+    },
+    {
+      "src": "assets/cases/drawsketch-4.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Cores e camadas no celular",
+        "en": "Colors and layers on phone"
+      }
+    }
+  ],
+  "result": {
+    "pt": "Testes no navegador que verificam os pixels renderizados, desfazer e refazer, pincéis, camadas, pressão da caneta, gestos de toque, recuperação local, tradução completa e uso offline. Os pacotes nativos são gerados pelo GitHub Actions.",
+    "en": "Browser tests check rendered pixels, undo and redo, brushes, layers, pen pressure, touch gestures, local recovery, complete localization and offline use. Native packages are built by GitHub Actions."
+  },
+  "metrics": [
+    {
+      "value": "8",
+      "label": {
+        "pt": "motores de pincel",
+        "en": "brush engines"
+      }
+    },
+    {
+      "value": "6",
+      "label": {
+        "pt": "plataformas",
+        "en": "platforms"
+      }
+    },
+    {
+      "value": "12",
+      "label": {
+        "pt": "versões salvas por canvas",
+        "en": "saved versions per canvas"
+      }
+    }
+  ],
+  "learnings": {
+    "pt": "",
+    "en": ""
+  },
+  "links": [
+    {
+      "label": {
+        "pt": "Repositório no GitHub",
+        "en": "GitHub repository"
+      },
+      "url": "https://github.com/NyxPjct/DrawSketch"
+    },
+    {
+      "label": {
+        "pt": "Versões e pacotes",
+        "en": "Releases and packages"
+      },
+      "url": "https://github.com/NyxPjct/DrawSketch/releases"
+    }
+  ],
+  "review": [
+    "contribution",
+    "problem"
+  ]
+}

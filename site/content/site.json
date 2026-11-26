@@ -1,0 +1,95 @@
+{
+  "_comment": "Perfil e configuração geral. Textos em {pt, en}. Links vazios (\"\") não aparecem no site.",
+  "name": "Nyx Project R",
+  "url": "https://nyxpjct.github.io",
+  "identity": {
+    "centerpiece": "raposa",
+    "kitsune": true,
+    "_comment": "centerpiece: \"raposa\" (máscara kitsune) ou \"lente\". kitsune: grava a máscara na borda da lente."
+  },
+  "hero": {
+    "title": {
+      "pt": "Construo software. Investigo como protegê-lo.",
+      "en": "I build software. I investigate how to protect it."
+    },
+    "lead": {
+      "pt": "Projetos de desenvolvimento e cibersegurança, com decisões técnicas e resultados documentados.",
+      "en": "Development and cybersecurity projects, with documented technical decisions and results."
+    },
+    "cta_primary": {
+      "pt": "Ver projetos",
+      "en": "See projects"
+    },
+    "cta_secondary": {
+      "pt": "Entrar em contato",
+      "en": "Get in touch"
+    }
+  },
+  "about": {
+    "pt": [
+      "Eu desenvolvo apps para celular, web e desktop e estudo segurança ofensiva, com foco em pentest de aplicações web.",
+      "Coloco segurança no código desde o começo: criptografia, autenticação e testes automatizados fazem parte de cada projeto. Pratico em laboratórios autorizados no TryHackMe e estou em formação em Defesa Cibernética.",
+      "Também uso design gráfico e edição de vídeo no dia a dia."
+    ],
+    "en": [
+      "I build apps for phone, web and desktop and study offensive security, focused on web application pentesting.",
+      "I put security into the code from the start: encryption, authentication and automated tests are part of every project. I practice in authorized labs on TryHackMe and I am studying Cyber Defense.",
+      "I also use graphic design and video editing day to day."
+    ]
+  },
+  "location": {
+    "pt": "Praia Grande, SP · remoto ou presencial",
+    "en": "Praia Grande, SP, Brazil · remote or on-site"
+  },
+  "available": {
+    "pt": "Disponível para novas oportunidades",
+    "en": "Open to new opportunities"
+  },
+  "contact": {
+    "title": {
+      "pt": "Vamos construir algo seguro?",
+      "en": "Shall we build something secure?"
+    },
+    "text": {
+      "pt": "Mande uma mensagem pelo formulário ou fale comigo nos canais abaixo.",
+      "en": "Send a message through the form or reach me on the channels below."
+    },
+    "form_endpoint": "https://formspree.io/f/mwlokobn",
+    "email": "",
+    "resume": "",
+    "channels": [
+      {
+        "label": "GitHub",
+        "handle": "NyxPjct",
+        "url": "https://github.com/NyxPjct"
+      },
+      {
+        "label": "Instagram",
+        "handle": "@nyxprojectr",
+        "url": "https://www.instagram.com/nyxprojectr"
+      },
+      {
+        "label": "TikTok",
+        "handle": "@manufsnl",
+        "url": "https://www.tiktok.com/@manufsnl"
+      },
+      {
+        "label": "X",
+        "handle": "@athosmanuf",
+        "url": "https://x.com/athosmanuf"
+      },
+      {
+        "label": "TryHackMe",
+        "handle": "ATHOS",
+        "url": "https://tryhackme.com/p/ATHOS"
+      },
+      {
+        "label": "LinkedIn",
+        "handle": "",
+        "url": ""
+      }
+    ]
+  },
+  "stats_host": "nyxpjct.github.io",
+  "stats_url": "https://nyxpjct.goatcounter.com/count"
+}

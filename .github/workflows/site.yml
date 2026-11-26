@@ -1,0 +1,47 @@
+# Gera o site a partir da pasta site/ e publica o resultado na raiz do repositório.
+name: Gera o site
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Imagens responsivas e de compartilhamento
+        run: |
+          pip install --quiet pillow
+          python3 site/tools/images.py
+          python3 site/tools/og.py
+
+      - name: Gera o site
+        run: python3 site/build.py --out /tmp/_build
+
+      - name: Atualiza os arquivos publicados
+        run: |
+          rsync -a --delete \
+            --exclude '/site/' --exclude '/.github/' --exclude '/.git/' \
+            --exclude '/README.md' --exclude '/assets/data/thm.json' \
+            /tmp/_build/ ./
+
+      - name: Envia as mudanças
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -m "Atualiza o site"
+          git pull --rebase --quiet
+          git push

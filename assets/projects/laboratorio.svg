@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <!-- Capa do Laboratório Nyx Project R: rede de teste abstrata (sem clichês de "hacker") -->
+  <defs>
+    <radialGradient id="g" cx="62%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#2a0f18"/>
+      <stop offset=".55" stop-color="#110b12"/>
+      <stop offset="1" stop-color="#0a090c"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <g fill="none" stroke="#e0455a" stroke-opacity=".45" stroke-width="1.5">
+    <path d="M190 520 L420 380 L640 430 L860 250 L1010 330"/>
+    <path d="M420 380 L520 210 L860 250"/>
+    <path d="M640 430 L720 600 L1010 330"/>
+    <path d="M190 520 L300 640 L720 600"/>
+  </g>
+  <g fill="none" stroke="#c4b5fd" stroke-opacity=".22" stroke-dasharray="4 8" stroke-width="1.5">
+    <path d="M520 210 L640 430"/><path d="M300 640 L420 380"/>
+  </g>
+  <g>
+    <circle cx="190" cy="520" r="10" fill="#0a090c" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="420" cy="380" r="12" fill="#0a090c" stroke="#e0455a" stroke-width="2"/>
+    <circle cx="520" cy="210" r="9" fill="#0a090c" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="640" cy="430" r="14" fill="#0a090c" stroke="#e0455a" stroke-width="2.5"/>
+    <circle cx="860" cy="250" r="11" fill="#0a090c" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="1010" cy="330" r="9" fill="#0a090c" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="720" cy="600" r="10" fill="#0a090c" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="300" cy="640" r="8" fill="#0a090c" stroke="#c4b5fd" stroke-width="2"/>
+    <circle cx="640" cy="430" r="44" fill="none" stroke="#e0455a" stroke-opacity=".35"/>
+    <circle cx="640" cy="430" r="80" fill="none" stroke="#e0455a" stroke-opacity=".15"/>
+  </g>
+  <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="15" fill="#c9c6d6" fill-opacity=".55">
+    <text x="440" y="372">10.10.0.12</text>
+    <text x="662" y="460">10.10.0.20 · 22, 80, 443</text>
+    <text x="878" y="242">10.10.0.31</text>
+    <text x="96" y="560">kali · vm</text>
+  </g>
+</svg>

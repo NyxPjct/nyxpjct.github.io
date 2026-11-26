@@ -1,0 +1,204 @@
+{
+  "slug": "marketai",
+  "status": "pronto",
+  "featured": false,
+  "order": 3,
+  "name": "MarketAI",
+  "area": "desenvolvimento",
+  "accent": "#6d8bff",
+  "version": "v1.4.0",
+  "license": "Apache-2.0",
+  "platforms": {
+    "pt": "Windows · Web (Cloud)",
+    "en": "Windows · Web (Cloud)"
+  },
+  "cover": "assets/projects/marketai.webp",
+  "cover_alt": {
+    "pt": "Painel de análise de produto",
+    "en": "Product analysis dashboard"
+  },
+  "summary": {
+    "pt": "Inteligência de mercado grátis e open source para preço, margem e concorrência.",
+    "en": "Free, open-source market intelligence for pricing, margins and competition."
+  },
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "SQLAlchemy",
+    "PostgreSQL",
+    "PyWebView",
+    "PyInstaller",
+    "pytest",
+    "Docker",
+    "GitHub Actions",
+    "Argon2 e JWT"
+  ],
+  "context": {
+    "pt": "O MarketAI ajuda vendedores, pequenas empresas e analistas a decidir se vale a pena vender um produto antes de comprar o estoque. Ele compara marketplaces, converte moedas, simula preços e mostra a margem real. A regra principal do projeto: o app não inventa preços, estoque, vendas ou tendências; quando a evidência é fraca, ele avisa. Sem planos pagos e sem limite de análises.",
+    "en": "MarketAI helps sellers, small businesses and analysts decide whether a product is worth selling before buying stock. It compares marketplaces, converts currencies, simulates prices and shows the real margin. The project's core rule: the app never fabricates prices, stock, sales or trends; when the evidence is weak, it says so. No paid plans and no analysis limits."
+  },
+  "problem": {
+    "pt": "Vendedores decidem o que comprar para revender com base em preços soltos e estimativas, sem ver a margem real depois de frete, impostos e taxas.",
+    "en": "Sellers decide what to buy for resale from scattered prices and guesses, without seeing the real margin after shipping, taxes and fees."
+  },
+  "contribution": {
+    "pt": "Projeto meu, do início ao fim: concepção, interface, arquitetura, segurança, testes e publicação das versões.",
+    "en": "My own project, end to end: concept, interface, architecture, security, tests and release publishing."
+  },
+  "architecture": [
+    {
+      "label": {
+        "pt": "Desktop",
+        "en": "Desktop"
+      },
+      "detail": {
+        "pt": "App Windows com PyWebView, empacotado com PyInstaller",
+        "en": "Windows app with PyWebView, packaged with PyInstaller"
+      }
+    },
+    {
+      "label": {
+        "pt": "API",
+        "en": "API"
+      },
+      "detail": {
+        "pt": "FastAPI com Pydantic",
+        "en": "FastAPI with Pydantic"
+      }
+    },
+    {
+      "label": {
+        "pt": "Dados",
+        "en": "Data"
+      },
+      "detail": {
+        "pt": "PostgreSQL via SQLAlchemy, isolado por conta",
+        "en": "PostgreSQL via SQLAlchemy, scoped per account"
+      }
+    },
+    {
+      "label": {
+        "pt": "Acesso",
+        "en": "Access"
+      },
+      "detail": {
+        "pt": "Argon2 e JWT com refresh tokens rotacionados",
+        "en": "Argon2 and JWT with rotated refresh tokens"
+      }
+    }
+  ],
+  "features": {
+    "pt": [
+      "Análise de produto com custos, frete, impostos e margem líquida",
+      "Comparação de marketplaces e sugestão de preço respeitando a margem mínima",
+      "Catálogo por SKU com busca, filtros e importação em lote por CSV",
+      "Monitoramento com alertas de variação de preço e de margem",
+      "Histórico por conta, com análises e alertas separados por usuário",
+      "Instalador para Windows 10 e 11 em cinco idiomas"
+    ],
+    "en": [
+      "Product analysis with costs, shipping, taxes and net margin",
+      "Marketplace comparison and price suggestions that respect the minimum margin",
+      "SKU catalog with search, filters and bulk CSV import",
+      "Monitoring with price-movement and margin alerts",
+      "Per-account history, with analyses and alerts separated by user",
+      "Windows 10 and 11 installer in five languages"
+    ]
+  },
+  "decisions": {
+    "pt": [
+      "Senhas com hash Argon2",
+      "Tokens JWT de curta duração e refresh tokens rotacionados, guardados como hash",
+      "Sessão local protegida com Windows DPAPI",
+      "Dados isolados por conta em todas as consultas",
+      "UUID aleatório de instalação em vez de fingerprint de hardware",
+      "HTTPS obrigatório, segredos fora do repositório e instalador publicado com hash SHA-256"
+    ],
+    "en": [
+      "Argon2 password hashing",
+      "Short-lived JWT access tokens and rotated refresh tokens stored as hashes",
+      "Local session data protected with Windows DPAPI",
+      "Data scoped by account in every query",
+      "Random installation UUID instead of hardware fingerprinting",
+      "HTTPS required, secrets kept out of the repository and installer published with a SHA-256 hash"
+    ]
+  },
+  "media": [
+    {
+      "src": "assets/cases/marketai-1.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Painel de análise de produto",
+        "en": "Product analysis dashboard"
+      }
+    },
+    {
+      "src": "assets/cases/marketai-2.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Importação de catálogo por CSV",
+        "en": "CSV catalog import"
+      }
+    },
+    {
+      "src": "assets/cases/marketai-3.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Catálogo por SKU",
+        "en": "SKU catalog"
+      }
+    }
+  ],
+  "result": {
+    "pt": "A versão 1.4.0 passou por 100 testes do Cloud, 17 testes do Desktop, regressão completa no navegador e validação real de instalação e atualização no Windows. O CI e o build do instalador rodam no GitHub Actions.",
+    "en": "Version 1.4.0 passed 100 Cloud tests, 17 Desktop tests, a full browser regression and real Windows install and upgrade validation. CI and the installer build run on GitHub Actions."
+  },
+  "metrics": [
+    {
+      "value": "100",
+      "label": {
+        "pt": "testes do Cloud",
+        "en": "Cloud tests"
+      }
+    },
+    {
+      "value": "17",
+      "label": {
+        "pt": "testes do Desktop",
+        "en": "Desktop tests"
+      }
+    },
+    {
+      "value": "5",
+      "label": {
+        "pt": "idiomas no instalador",
+        "en": "installer languages"
+      }
+    }
+  ],
+  "learnings": {
+    "pt": "",
+    "en": ""
+  },
+  "links": [
+    {
+      "label": {
+        "pt": "Repositório no GitHub",
+        "en": "GitHub repository"
+      },
+      "url": "https://github.com/NyxPjct/MarketAI"
+    },
+    {
+      "label": {
+        "pt": "Baixar a versão 1.4.0",
+        "en": "Download version 1.4.0"
+      },
+      "url": "https://github.com/NyxPjct/MarketAI/releases/tag/v1.4.0"
+    }
+  ],
+  "review": [
+    "contribution",
+    "problem"
+  ]
+}

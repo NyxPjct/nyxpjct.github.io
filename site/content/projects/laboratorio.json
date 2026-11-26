@@ -1,0 +1,153 @@
+{
+  "slug": "laboratorio",
+  "status": "pronto",
+  "featured": false,
+  "order": 6,
+  "name": "Laboratório Nyx Project R",
+  "area": "ciberseguranca",
+  "accent": "#e0455a",
+  "version": "",
+  "license": "",
+  "platforms": {
+    "pt": "TryHackMe · ambientes controlados",
+    "en": "TryHackMe · controlled environments"
+  },
+  "cover": "assets/projects/laboratorio.svg",
+  "cover_alt": {
+    "pt": "Diagrama abstrato de uma rede de teste",
+    "en": "Abstract diagram of a test network"
+  },
+  "summary": {
+    "pt": "Prática de segurança ofensiva e defensiva em ambientes autorizados: reconhecimento, vulnerabilidades, exploração e hardening.",
+    "en": "Offensive and defensive security practice in authorized environments: reconnaissance, vulnerabilities, exploitation and hardening."
+  },
+  "technologies": [
+    "OSINT",
+    "Shodan",
+    "Maltego",
+    "Nmap",
+    "OpenVAS",
+    "Metasploit",
+    "Burp Suite",
+    "John the Ripper",
+    "Netcat",
+    "Wireshark",
+    "Autopsy",
+    "Kali Linux",
+    "Parrot OS",
+    "Linux",
+    "Hardening de sistemas",
+    "Configuração e análise de firewall",
+    "Red Team / Blue Team (expert)",
+    "TryHackMe"
+  ],
+  "context": {
+    "pt": "Projeto independente para consolidar na prática o que estudo em Defesa Cibernética, fora do ambiente acadêmico. Todo teste acontece em laboratórios autorizados, como os do TryHackMe, e em máquinas de teste próprias.",
+    "en": "An independent project to put what I study in Cyber Defense into practice, outside the classroom. Every test happens in authorized labs, such as TryHackMe, and on my own test machines."
+  },
+  "problem": {
+    "pt": "Segurança ofensiva só se aprende testando, e testar fora de um ambiente autorizado não é uma opção. O laboratório dá um lugar seguro para praticar o ciclo completo e documentar cada etapa.",
+    "en": "Offensive security is learned by testing, and testing outside an authorized environment is not an option. The lab gives a safe place to practice the full cycle and document each step."
+  },
+  "contribution": {
+    "pt": "Montei e conduzo o laboratório: escolho os cenários, executo as etapas e registro o que encontrei e como corrigir.",
+    "en": "I set up and run the lab: I choose the scenarios, carry out each stage and record what I found and how to fix it."
+  },
+  "architecture": [
+    {
+      "label": {
+        "pt": "Reconhecimento",
+        "en": "Reconnaissance"
+      },
+      "detail": {
+        "pt": "OSINT com Shodan e Maltego",
+        "en": "OSINT with Shodan and Maltego"
+      }
+    },
+    {
+      "label": {
+        "pt": "Varredura",
+        "en": "Scanning"
+      },
+      "detail": {
+        "pt": "Nmap e OpenVAS para mapear serviços e vulnerabilidades",
+        "en": "Nmap and OpenVAS to map services and vulnerabilities"
+      }
+    },
+    {
+      "label": {
+        "pt": "Exploração",
+        "en": "Exploitation"
+      },
+      "detail": {
+        "pt": "Metasploit, Burp Suite, John the Ripper e Netcat",
+        "en": "Metasploit, Burp Suite, John the Ripper and Netcat"
+      }
+    },
+    {
+      "label": {
+        "pt": "Defesa",
+        "en": "Defense"
+      },
+      "detail": {
+        "pt": "Hardening, firewall e análise com Wireshark e Autopsy",
+        "en": "Hardening, firewall and analysis with Wireshark and Autopsy"
+      }
+    }
+  ],
+  "features": {
+    "pt": [
+      "OSINT aplicado a reconhecimento de alvos",
+      "Mapeamento e análise de vulnerabilidades em ambientes controlados",
+      "Simulação de ataque e defesa (Red Team e Blue Team)",
+      "Pentest introdutório em aplicações e redes de teste",
+      "Configuração e análise de firewall",
+      "Hardening básico de sistemas operacionais"
+    ],
+    "en": [
+      "OSINT applied to target reconnaissance",
+      "Vulnerability mapping and analysis in controlled environments",
+      "Attack and defense simulation (Red Team and Blue Team)",
+      "Introductory pentesting of test applications and networks",
+      "Firewall configuration and analysis",
+      "Basic operating system hardening"
+    ]
+  },
+  "decisions": {
+    "pt": [
+      "Só ambientes autorizados: laboratórios do TryHackMe e máquinas de teste próprias",
+      "Kali Linux e Parrot OS como sistemas de ataque, sempre em máquinas virtuais",
+      "Cada etapa documentada com o que foi encontrado, o risco e a correção sugerida",
+      "Trilha Jr Penetration Tester como guia de estudo"
+    ],
+    "en": [
+      "Authorized environments only: TryHackMe labs and my own test machines",
+      "Kali Linux and Parrot OS as attack systems, always in virtual machines",
+      "Every stage documented with what was found, the risk and the suggested fix",
+      "The Jr Penetration Tester path as a study guide"
+    ]
+  },
+  "media": [],
+  "result": {
+    "pt": "",
+    "en": ""
+  },
+  "thm_stats": true,
+  "learnings": {
+    "pt": "",
+    "en": ""
+  },
+  "links": [
+    {
+      "label": {
+        "pt": "Perfil no TryHackMe",
+        "en": "TryHackMe profile"
+      },
+      "url": "https://tryhackme.com/p/ATHOS"
+    }
+  ],
+  "review": [
+    "contribution",
+    "decisions"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "_comment": "Áreas: cada projeto aponta para uma área pelo id. Uma área nova aparece sozinha nos filtros.",
+  "areas": [
+    {
+      "id": "desenvolvimento",
+      "name": {
+        "pt": "Desenvolvimento",
+        "en": "Development"
+      },
+      "color": "#8b5cf6",
+      "description": {
+        "pt": "Apps para celular, web e desktop, com arquitetura pensada para funcionar offline, proteger dados e ser testada.",
+        "en": "Apps for phone, web and desktop, designed to work offline, protect data and be tested."
+      }
+    },
+    {
+      "id": "ciberseguranca",
+      "name": {
+        "pt": "Cibersegurança",
+        "en": "Cybersecurity"
+      },
+      "color": "#e0455a",
+      "description": {
+        "pt": "Laboratórios autorizados, reconhecimento, análise de vulnerabilidades, hardening e documentação técnica.",
+        "en": "Authorized labs, reconnaissance, vulnerability analysis, hardening and technical documentation."
+      }
+    }
+  ]
+}

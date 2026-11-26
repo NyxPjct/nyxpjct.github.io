@@ -1,0 +1,19 @@
+{
+  "slug": "jogo",
+  "status": "em-breve",
+  "order": 8,
+  "name": {
+    "pt": "Jogo de plataforma",
+    "en": "Platform game"
+  },
+  "area": "desenvolvimento",
+  "accent": "#8b5cf6",
+  "summary": {
+    "pt": "Um jogo de plataforma em desenvolvimento. Mais detalhes em breve.",
+    "en": "A platform game in development. More details soon."
+  },
+  "eta": {
+    "pt": "em desenvolvimento",
+    "en": "in development"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "slug": "honeymoney",
+  "status": "pronto",
+  "featured": false,
+  "order": 4,
+  "name": "HoneyMoney",
+  "area": "desenvolvimento",
+  "accent": "#e0a84a",
+  "version": "v0.1.0 · MVP",
+  "license": "AGPL-3.0",
+  "platforms": {
+    "pt": "Web",
+    "en": "Web"
+  },
+  "cover": "assets/projects/honeymoney.webp",
+  "cover_alt": {
+    "pt": "Página inicial do HoneyMoney",
+    "en": "HoneyMoney home page"
+  },
+  "summary": {
+    "pt": "Agentes de IA que criam uma oferta digital do zero, de graça e sem promessas de renda.",
+    "en": "AI agents that build a digital offer from scratch, for free and without income promises."
+  },
+  "technologies": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "tRPC",
+    "TanStack Query",
+    "Supabase",
+    "PostgreSQL",
+    "Inngest",
+    "Zod",
+    "Vercel AI SDK",
+    "Claude",
+    "OpenAI",
+    "Gemini",
+    "Agentes de IA",
+    "Vitest",
+    "ESLint",
+    "PostHog",
+    "GitHub Actions",
+    "RLS e Supabase Vault"
+  ],
+  "context": {
+    "pt": "O HoneyMoney é uma plataforma grátis e open source para quem quer vender um produto digital próprio, como e-book, curso, planilha, template ou mentoria, sem pagar uma assinatura cara para começar. Você preenche um briefing curto e uma equipe de seis agentes de IA trabalha em sequência, num escritório animado que mostra o andamento. Cada pessoa usa a própria chave de IA: sem assinatura, sem moeda interna e sem promessas de renda.",
+    "en": "HoneyMoney is a free, open-source platform for people who want to sell their own digital product, such as an e-book, course, spreadsheet, template or mentoring, without paying an expensive subscription to get started. You fill in a short brief and a team of six AI agents works in sequence, in an animated office that shows the progress. Everyone uses their own AI key: no subscription, no in-app currency and no income promises."
+  },
+  "problem": {
+    "pt": "Montar uma oferta digital do zero costuma exigir assinaturas caras e ferramentas que prometem renda fácil.",
+    "en": "Building a digital offer from scratch usually takes expensive subscriptions and tools that promise easy income."
+  },
+  "contribution": {
+    "pt": "Projeto meu, do início ao fim: concepção, interface, arquitetura, segurança, testes e publicação das versões.",
+    "en": "My own project, end to end: concept, interface, architecture, security, tests and release publishing."
+  },
+  "architecture": [
+    {
+      "label": {
+        "pt": "Web",
+        "en": "Web"
+      },
+      "detail": {
+        "pt": "Next.js com tRPC e TanStack Query",
+        "en": "Next.js with tRPC and TanStack Query"
+      }
+    },
+    {
+      "label": {
+        "pt": "Dados",
+        "en": "Data"
+      },
+      "detail": {
+        "pt": "Supabase (PostgreSQL) com RLS em todas as tabelas",
+        "en": "Supabase (PostgreSQL) with RLS on every table"
+      }
+    },
+    {
+      "label": {
+        "pt": "Fila",
+        "en": "Queue"
+      },
+      "detail": {
+        "pt": "Worker com Inngest",
+        "en": "Worker with Inngest"
+      }
+    },
+    {
+      "label": {
+        "pt": "Agentes",
+        "en": "Agents"
+      },
+      "detail": {
+        "pt": "Seis agentes com Vercel AI SDK e a chave de IA do próprio usuário",
+        "en": "Six agents with the Vercel AI SDK and the user's own AI key"
+      }
+    }
+  ],
+  "features": {
+    "pt": [
+      "Gerente: coordena a fila e pergunta quando falta informação",
+      "Pesquisadora: mapeia nicho, dores e objeções do público",
+      "Estrategista: define promessa, formato, preço sugerido e estrutura",
+      "Copywriter: escreve headline, página de vendas, e-mails e anúncios",
+      "Designer: monta a página de vendas em blocos",
+      "Sentinela: revisa tudo e devolve ao agente responsável quando encontra promessa de renda, alegação de saúde, resultado garantido ou texto copiado"
+    ],
+    "en": [
+      "Manager: coordinates the queue and asks when information is missing",
+      "Researcher: maps the niche, pains and objections of the audience",
+      "Strategist: defines the promise, format, suggested price and structure",
+      "Copywriter: writes the headline, sales page, emails and ads",
+      "Designer: builds the sales page in blocks",
+      "Sentinel: reviews everything and sends work back when it finds income promises, health claims, guaranteed results or copied text"
+    ]
+  },
+  "decisions": {
+    "pt": [
+      "Chaves de IA guardadas no Supabase Vault: só o servidor descriptografa, e elas nunca vão ao navegador nem aos logs",
+      "RLS (Row Level Security) em todas as tabelas",
+      "Conteúdo de terceiros entra nos prompts como dado delimitado",
+      "Páginas publicadas com CSP restritiva num subdomínio separado",
+      "Rate limit, exportação e exclusão de conta (LGPD)",
+      "Política de segurança no repositório para relatar falhas"
+    ],
+    "en": [
+      "AI keys stored in Supabase Vault: only the server decrypts them, and they never reach the browser or the logs",
+      "RLS (Row Level Security) on every table",
+      "Third-party content enters prompts as delimited data",
+      "Published pages served with a strict CSP on a separate subdomain",
+      "Rate limiting, account export and deletion (LGPD)",
+      "Security policy in the repository for reporting flaws"
+    ]
+  },
+  "media": [
+    {
+      "src": "assets/cases/honeymoney-1.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Página inicial do HoneyMoney",
+        "en": "HoneyMoney home page"
+      }
+    },
+    {
+      "src": "assets/cases/honeymoney-2.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Escritório de agentes",
+        "en": "Agent office"
+      }
+    }
+  ],
+  "result": {
+    "pt": "Monorepo com pnpm, TypeScript e ESLint, separado em app web, worker e pacotes de agentes, banco e interface. Está na fase 1 (MVP); as próximas fases trazem catálogo de referência e comunidade.",
+    "en": "A pnpm monorepo with TypeScript and ESLint, split into a web app, a worker and packages for agents, database and UI. It is in phase 1 (MVP); the next phases add a reference catalog and community features."
+  },
+  "metrics": [
+    {
+      "value": "6",
+      "label": {
+        "pt": "agentes de IA em sequência",
+        "en": "AI agents in sequence"
+      }
+    },
+    {
+      "value": "100%",
+      "label": {
+        "pt": "das tabelas com RLS",
+        "en": "of tables with RLS"
+      }
+    },
+    {
+      "value": "0",
+      "label": {
+        "pt": "assinaturas para começar",
+        "en": "subscriptions to start"
+      }
+    }
+  ],
+  "learnings": {
+    "pt": "",
+    "en": ""
+  },
+  "links": [
+    {
+      "label": {
+        "pt": "Repositório no GitHub",
+        "en": "GitHub repository"
+      },
+      "url": "https://github.com/NyxPjct/HoneyMoney"
+    }
+  ],
+  "review": [
+    "contribution",
+    "problem"
+  ]
+}

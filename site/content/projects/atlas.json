@@ -1,0 +1,201 @@
+{
+  "slug": "atlas-da-mente",
+  "status": "pronto",
+  "featured": false,
+  "order": 5,
+  "name": "Atlas da Mente",
+  "area": "desenvolvimento",
+  "accent": "#5eb6d8",
+  "version": "v0.0.0 · teste",
+  "license": "",
+  "platforms": {
+    "pt": "Windows · Linux · Android · navegador",
+    "en": "Windows · Linux · Android · browser"
+  },
+  "cover": "assets/projects/atlas.webp",
+  "cover_alt": {
+    "pt": "Painel do psicólogo com o status das avaliações",
+    "en": "Psychologist dashboard with assessment status"
+  },
+  "summary": {
+    "pt": "Avaliações para psicólogos: o profissional monta e envia, o paciente responde na própria conta e os dois consultam o resumo.",
+    "en": "Assessments for psychologists: the professional builds and sends them, the patient answers in their own account and both can review the summary."
+  },
+  "technologies": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Node.js",
+    "SQLite",
+    "Electron",
+    "Android"
+  ],
+  "context": {
+    "pt": "O Atlas da Mente é um app de avaliações para psicólogos que funciona no computador (Windows e Linux), no Android e pelo navegador. O psicólogo monta e envia uma avaliação; o paciente responde na própria conta, pode parar e retomar depois, e ao final os dois consultam o resumo. O banco tem 160 questões autorais em oito módulos, e o profissional pode importar questionários próprios.",
+    "en": "Atlas da Mente is an assessment app for psychologists that runs on desktop (Windows and Linux), on Android and in the browser. The psychologist builds and sends an assessment; the patient answers in their own account, can pause and resume, and at the end both can review the summary. The bank has 160 original questions in eight modules, and professionals can import their own questionnaires."
+  },
+  "problem": {
+    "pt": "Aplicar questionários entre as sessões costuma depender de papel, formulários genéricos ou planilhas, sem separar o acesso de cada paciente nem guardar o progresso de quem para no meio.",
+    "en": "Giving questionnaires between sessions usually relies on paper, generic forms or spreadsheets, with no separate access per patient and no saved progress for those who stop halfway."
+  },
+  "contribution": {
+    "pt": "Projeto meu, do início ao fim: concepção, questões autorais, interface, servidor, segurança das contas, testes e os pacotes para computador e Android.",
+    "en": "My own project, end to end: concept, original questions, interface, server, account security, tests and the desktop and Android packages."
+  },
+  "architecture": [
+    {
+      "label": {
+        "pt": "Interface",
+        "en": "Interface"
+      },
+      "detail": {
+        "pt": "HTML, CSS e JavaScript, sem framework",
+        "en": "HTML, CSS and JavaScript, no framework"
+      }
+    },
+    {
+      "label": {
+        "pt": "Servidor",
+        "en": "Server"
+      },
+      "detail": {
+        "pt": "Node.js com o SQLite nativo (node:sqlite)",
+        "en": "Node.js with built-in SQLite (node:sqlite)"
+      }
+    },
+    {
+      "label": {
+        "pt": "Contas",
+        "en": "Accounts"
+      },
+      "detail": {
+        "pt": "Perfis de psicólogo e paciente, ligados por código de vínculo",
+        "en": "Psychologist and patient profiles, linked by a pairing code"
+      }
+    },
+    {
+      "label": {
+        "pt": "Plataformas",
+        "en": "Platforms"
+      },
+      "detail": {
+        "pt": "Electron no Windows e Linux; WebView no Android",
+        "en": "Electron on Windows and Linux; WebView on Android"
+      }
+    }
+  ],
+  "features": {
+    "pt": [
+      "Oito módulos de 20 questões: TDAH, autismo, dislexia, comportamento, raciocínio lógico, sono, ansiedade e estresse, humor e rotina",
+      "Envio por código de vínculo, com orientação opcional ao paciente",
+      "Progresso salvo a cada resposta, com opção de pular questões",
+      "Resumo por tema e relatório para imprimir",
+      "Desativar o acesso retira o envio da área do paciente e bloqueia o link direto",
+      "Importação de questionários próprios por texto ou JSON, com versões, exportação e arquivamento"
+    ],
+    "en": [
+      "Eight modules of 20 questions: ADHD, autism, dyslexia, behavior, logical reasoning, sleep, anxiety and stress, mood and routine",
+      "Sending by pairing code, with optional guidance for the patient",
+      "Progress saved with every answer, with the option to skip questions",
+      "Summary by theme and a printable report",
+      "Disabling access removes the assessment from the patient area and blocks the direct link",
+      "Import of custom questionnaires by text or JSON, with versions, export and archiving"
+    ]
+  },
+  "decisions": {
+    "pt": [
+      "Senhas com scrypt, salt próprio e comparação em tempo constante",
+      "Sessão em cookie HttpOnly e SameSite, guardada no banco só como hash SHA-256",
+      "CSP restritiva com frame-ancestors 'none', nosniff e no-referrer",
+      "O código de vínculo identifica a conta, mas não dá acesso às respostas; o link direto exige o login do paciente vinculado",
+      "Contas de demonstração desligadas em produção",
+      "Aviso claro: as questões não têm validação psicométrica e não fornecem diagnóstico"
+    ],
+    "en": [
+      "Passwords hashed with scrypt, a per-user salt and constant-time comparison",
+      "Session in an HttpOnly, SameSite cookie, stored in the database only as a SHA-256 hash",
+      "Strict CSP with frame-ancestors 'none', nosniff and no-referrer",
+      "The pairing code identifies the account but grants no access to answers; the direct link requires the linked patient's login",
+      "Demo accounts disabled in production",
+      "A clear notice: the questions have no psychometric validation and provide no diagnosis"
+    ]
+  },
+  "media": [
+    {
+      "src": "assets/cases/atlas-1.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Painel do psicólogo no computador",
+        "en": "Psychologist dashboard on desktop"
+      }
+    },
+    {
+      "src": "assets/cases/atlas-3.webp",
+      "kind": "wide",
+      "alt": {
+        "pt": "Banco com oito módulos de vinte questões",
+        "en": "Bank of eight twenty-question modules"
+      }
+    },
+    {
+      "src": "assets/cases/atlas-2.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Conta do paciente no celular",
+        "en": "Patient account on the phone"
+      }
+    },
+    {
+      "src": "assets/cases/atlas-4.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Importação de questionário no celular",
+        "en": "Questionnaire import on the phone"
+      }
+    }
+  ],
+  "result": {
+    "pt": "Versão de teste 0.0.0, com pacotes para Windows, Linux e Android. Os testes automatizados (node --test) cobrem o catálogo, o isolamento entre contas, o progresso, a migração de versões anteriores e os questionários importados.",
+    "en": "Test version 0.0.0, with packages for Windows, Linux and Android. Automated tests (node --test) cover the catalog, account isolation, progress, migration from earlier versions and imported questionnaires."
+  },
+  "metrics": [
+    {
+      "value": "160",
+      "label": {
+        "pt": "questões autorais",
+        "en": "original questions"
+      }
+    },
+    {
+      "value": "8",
+      "label": {
+        "pt": "módulos",
+        "en": "modules"
+      }
+    },
+    {
+      "value": "4",
+      "label": {
+        "pt": "formas de usar: Windows, Linux, Android e navegador",
+        "en": "ways to use it: Windows, Linux, Android and browser"
+      }
+    }
+  ],
+  "learnings": {
+    "pt": "",
+    "en": ""
+  },
+  "links": [
+    {
+      "label": {
+        "pt": "Repositório no GitHub",
+        "en": "GitHub repository"
+      },
+      "url": "https://github.com/NyxPjct/Atlas-da-Mente-"
+    }
+  ],
+  "review": [
+    "contribution",
+    "problem"
+  ]
+}

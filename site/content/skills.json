@@ -1,0 +1,332 @@
+{
+  "_comment": "Grupos de competências. Uma tecnologia que aparece em 'technologies' de um projeto ganha o link para ele automaticamente.",
+  "groups": [
+    {
+      "title": {
+        "pt": "Linguagens",
+        "en": "Languages"
+      },
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "SQL",
+        "HTML",
+        "CSS",
+        "C#",
+        "Ruby",
+        "Bash",
+        "PowerShell"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Mobile e desktop",
+        "en": "Mobile and desktop"
+      },
+      "items": [
+        "React Native",
+        "Expo",
+        "Capacitor",
+        "Reanimated",
+        "Android",
+        "iOS",
+        "Electron",
+        "electron-builder",
+        "PyWebView",
+        "PyInstaller"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Web e front-end",
+        "en": "Web and front-end"
+      },
+      "items": [
+        "React",
+        "Next.js",
+        "Vite",
+        "Tailwind CSS",
+        "TanStack Query",
+        "Zustand",
+        "i18next",
+        "Canvas 2D"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Back-end e dados",
+        "en": "Back-end and data"
+      },
+      "items": [
+        "Node.js",
+        "Express",
+        "Socket.IO",
+        "tRPC",
+        "Inngest",
+        "FastAPI",
+        "Pydantic",
+        "Zod",
+        "Supabase",
+        "PostgreSQL",
+        "SQLite",
+        "SQLAlchemy"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Inteligência artificial",
+        "en": "Artificial intelligence"
+      },
+      "items": [
+        "Agentes de IA",
+        "Integração com LLMs",
+        "Vercel AI SDK",
+        "Claude",
+        "OpenAI",
+        "Gemini"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Segurança ofensiva e pentest",
+        "en": "Offensive security and pentesting"
+      },
+      "items": [
+        "OSINT",
+        "Shodan",
+        "Maltego",
+        "theHarvester",
+        "Amass",
+        "Subfinder",
+        "Nmap",
+        "Masscan",
+        "Burp Suite",
+        "OWASP ZAP",
+        "Metasploit",
+        "sqlmap",
+        "ffuf",
+        "Gobuster",
+        "Nikto",
+        "Nuclei",
+        "Hydra",
+        "John the Ripper",
+        "Hashcat",
+        "Netcat",
+        "Wireshark",
+        "Aircrack-ng",
+        "Kali Linux",
+        "Parrot OS",
+        "Linux",
+        "TryHackMe",
+        "Hack The Box"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Active Directory e Windows",
+        "en": "Active Directory and Windows"
+      },
+      "items": [
+        "Active Directory",
+        "BloodHound",
+        "Impacket",
+        "NetExec (CrackMapExec)",
+        "Responder",
+        "Mimikatz",
+        "Rubeus",
+        "Kerberoasting"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Análise de vulnerabilidades",
+        "en": "Vulnerability management"
+      },
+      "items": [
+        "Nessus",
+        "OpenVAS",
+        "Qualys",
+        "Rapid7 InsightVM",
+        "Nuclei",
+        "CVSS",
+        "CVE / NVD"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Blue Team, SOC e SIEM",
+        "en": "Blue Team, SOC and SIEM"
+      },
+      "items": [
+        "Splunk",
+        "Microsoft Sentinel",
+        "Elastic (ELK)",
+        "Wazuh",
+        "Suricata",
+        "Snort",
+        "Zeek",
+        "Sigma",
+        "YARA",
+        "CrowdStrike Falcon",
+        "Microsoft Defender for Endpoint"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Forense e resposta a incidentes",
+        "en": "Forensics and incident response"
+      },
+      "items": [
+        "Autopsy",
+        "Volatility",
+        "FTK Imager",
+        "Velociraptor",
+        "KAPE",
+        "Análise de logs",
+        "Resposta a incidentes"
+      ]
+    },
+    {
+      "title": {
+        "pt": "AppSec e DevSecOps",
+        "en": "AppSec and DevSecOps"
+      },
+      "items": [
+        "OWASP Top 10",
+        "Semgrep",
+        "SonarQube",
+        "Snyk",
+        "Trivy",
+        "Gitleaks",
+        "TruffleHog",
+        "MobSF",
+        "Frida"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Segurança em nuvem",
+        "en": "Cloud security"
+      },
+      "items": [
+        "AWS",
+        "Microsoft Azure",
+        "IAM",
+        "Prowler",
+        "ScoutSuite",
+        "Pacu"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Frameworks e normas",
+        "en": "Frameworks and standards"
+      },
+      "items": [
+        "MITRE ATT&CK",
+        "Cyber Kill Chain",
+        "NIST CSF",
+        "ISO 27001",
+        "CIS Controls",
+        "LGPD"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Defesa e segurança no código",
+        "en": "Defense and secure code"
+      },
+      "items": [
+        "Hardening de sistemas",
+        "Configuração e análise de firewall",
+        "Red Team / Blue Team (expert)",
+        "AES-256-GCM e PBKDF2",
+        "Argon2 e JWT",
+        "RLS e Supabase Vault",
+        "CSP e hardening web"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Qualidade e entrega",
+        "en": "Quality and delivery"
+      },
+      "items": [
+        "Playwright",
+        "Vitest",
+        "pytest",
+        "axe-core",
+        "ESLint",
+        "GitHub Actions",
+        "Docker",
+        "Vercel",
+        "Railway",
+        "PostHog"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Design e mídia",
+        "en": "Design and media"
+      },
+      "items": [
+        "Photoshop",
+        "Illustrator",
+        "CorelDraw",
+        "Canva",
+        "Edição de vídeo",
+        "Pacote Office"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Idiomas",
+        "en": "Languages spoken"
+      },
+      "items": [
+        "Português (nativo)",
+        "Inglês (fluente)",
+        "Francês (pré-intermediário)",
+        "Espanhol (básico)",
+        "Latim (básico)"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Competências complementares",
+        "en": "Complementary skills"
+      },
+      "items": [
+        "Comunicação de riscos para quem não é técnico",
+        "Triagem e priorização",
+        "Documentação técnica",
+        "Pensamento investigativo"
+      ]
+    }
+  ],
+  "translations": {
+    "Agentes de IA": "AI agents",
+    "Integração com LLMs": "LLM integration",
+    "Hardening de sistemas": "System hardening",
+    "Configuração e análise de firewall": "Firewall configuration and analysis",
+    "Red Team / Blue Team (expert)": "Red Team / Blue Team (expert)",
+    "AES-256-GCM e PBKDF2": "AES-256-GCM and PBKDF2",
+    "Argon2 e JWT": "Argon2 and JWT",
+    "RLS e Supabase Vault": "RLS and Supabase Vault",
+    "CSP e hardening web": "CSP and web hardening",
+    "Edição de vídeo": "Video editing",
+    "Pacote Office": "Microsoft Office",
+    "Português (nativo)": "Portuguese (native)",
+    "Inglês (fluente)": "English (fluent)",
+    "Francês (pré-intermediário)": "French (lower intermediate)",
+    "Espanhol (básico)": "Spanish (basic)",
+    "Latim (básico)": "Latin (basic)",
+    "Comunicação de riscos para quem não é técnico": "Explaining risk to non-technical people",
+    "Triagem e priorização": "Triage and prioritization",
+    "Documentação técnica": "Technical documentation",
+    "Pensamento investigativo": "Investigative thinking",
+    "Análise de logs": "Log analysis",
+    "Resposta a incidentes": "Incident response"
+  }
+}

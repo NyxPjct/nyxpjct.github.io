@@ -1,0 +1,216 @@
+{
+  "slug": "dailyapp",
+  "status": "pronto",
+  "featured": true,
+  "order": 1,
+  "name": "DailyAPP",
+  "area": "desenvolvimento",
+  "accent": "#8b5cf6",
+  "version": "v1.3.0",
+  "license": "",
+  "platforms": {
+    "pt": "Android · iOS · navegador",
+    "en": "Android · iOS · browser"
+  },
+  "cover": "assets/projects/dailyapp.webp",
+  "cover_alt": {
+    "pt": "Tela Hoje",
+    "en": "Today screen"
+  },
+  "summary": {
+    "pt": "Tarefas, agenda e finanças pessoais num app só, que funciona offline e guarda tudo no aparelho.",
+    "en": "Tasks, calendar and personal finance in a single app that works offline and keeps everything on the device."
+  },
+  "technologies": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "Capacitor",
+    "Android",
+    "iOS",
+    "Playwright",
+    "axe-core",
+    "GitHub Actions",
+    "AES-256-GCM e PBKDF2"
+  ],
+  "context": {
+    "pt": "O DailyAPP junta a rotina e o dinheiro do dia a dia num lugar só. Ele roda no celular, no Android e no iPhone, e também abre direto no navegador do computador, sem conta, sem servidor e sem internet. A interface é feita em React, empacotada com Capacitor, e está em cinco idiomas: inglês, português, espanhol, francês e alemão.",
+    "en": "DailyAPP brings daily routines and money together in one place. It runs on Android and iPhone, and also opens straight in a desktop browser, with no account, no server and no internet required. The interface is built in React, packaged with Capacitor, and available in five languages: English, Portuguese, Spanish, French and German."
+  },
+  "problem": {
+    "pt": "Tarefas, agenda e finanças costumam ficar espalhadas em apps diferentes, que pedem conta, internet e guardam os dados de outra pessoa em servidores de terceiros.",
+    "en": "Tasks, calendar and money usually live in separate apps that require an account and internet access, and keep personal data on third-party servers."
+  },
+  "contribution": {
+    "pt": "Projeto meu, do início ao fim: concepção, interface, arquitetura, segurança, testes e publicação das versões.",
+    "en": "My own project, end to end: concept, interface, architecture, security, tests and release publishing."
+  },
+  "architecture": [
+    {
+      "label": {
+        "pt": "Interface",
+        "en": "Interface"
+      },
+      "detail": {
+        "pt": "React + TypeScript (Vite)",
+        "en": "React + TypeScript (Vite)"
+      }
+    },
+    {
+      "label": {
+        "pt": "Plataformas",
+        "en": "Platforms"
+      },
+      "detail": {
+        "pt": "Capacitor: Android, iOS e navegador",
+        "en": "Capacitor: Android, iOS and browser"
+      }
+    },
+    {
+      "label": {
+        "pt": "Dados",
+        "en": "Data"
+      },
+      "detail": {
+        "pt": "Guardados só no aparelho, em centavos inteiros",
+        "en": "Stored only on the device, in integer cents"
+      }
+    },
+    {
+      "label": {
+        "pt": "Backup",
+        "en": "Backup"
+      },
+      "detail": {
+        "pt": "AES-256-GCM com chave derivada por PBKDF2",
+        "en": "AES-256-GCM with a PBKDF2-derived key"
+      }
+    }
+  ],
+  "features": {
+    "pt": [
+      "Agenda integrada com tarefas, receitas, contas e parcelas, com filtros",
+      "Até três prioridades do dia e tarefas com até 30 etapas",
+      "Importação de extratos CSV e OFX com revisão e detecção de duplicados",
+      "Contas, transferências, cartões e compras em até 48 parcelas, com divisão exata dos centavos",
+      "Orçamentos por categoria com avisos em 80% e 100%, relatórios mensais e metas",
+      "Conversão entre BRL, USD, EUR, GBP, CAD e AUD, com cotação online ou manual"
+    ],
+    "en": [
+      "Integrated calendar with tasks, income, bills and installments, with filters",
+      "Up to three daily priorities and tasks with up to 30 steps",
+      "CSV and OFX statement imports with review and duplicate detection",
+      "Accounts, transfers, credit cards and purchases split into up to 48 installments with exact cent allocation",
+      "Category budgets with alerts at 80% and 100%, monthly reports and goals",
+      "Conversion between BRL, USD, EUR, GBP, CAD and AUD, with online or manual rates"
+    ]
+  },
+  "decisions": {
+    "pt": [
+      "Dados guardados só no aparelho, sem conta e sem enviar registros pessoais",
+      "Backup protegido com AES-256-GCM e PBKDF2-SHA256 com 600 mil iterações, com salt e nonce novos a cada exportação",
+      "Criptografia de bibliotecas com versão fixada (@noble/ciphers e @noble/hashes); a senha nunca é salva nem registrada",
+      "Arquivos da versão publicados com hash SHA-256 para conferência",
+      "Cálculos em centavos inteiros, sem erro de arredondamento"
+    ],
+    "en": [
+      "Data stays on the device, with no account and no personal records sent anywhere",
+      "Protected backups with AES-256-GCM and PBKDF2-SHA256 at 600,000 iterations, with a fresh salt and nonce per export",
+      "Cryptography from pinned libraries (@noble/ciphers and @noble/hashes); the password is never stored or logged",
+      "Release files published with SHA-256 hashes for verification",
+      "Calculations in integer cents, with no rounding errors"
+    ]
+  },
+  "media": [
+    {
+      "src": "assets/cases/dailyapp-1.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Tela Hoje",
+        "en": "Today screen"
+      }
+    },
+    {
+      "src": "assets/cases/dailyapp-2.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Agenda integrada",
+        "en": "Integrated calendar"
+      }
+    },
+    {
+      "src": "assets/cases/dailyapp-3.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Importação de extrato",
+        "en": "Statement import"
+      }
+    },
+    {
+      "src": "assets/cases/dailyapp-4.webp",
+      "kind": "phone",
+      "alt": {
+        "pt": "Backup protegido por senha",
+        "en": "Password-protected backup"
+      }
+    }
+  ],
+  "result": {
+    "pt": "127 testes automatizados com Playwright e Chromium, cobrindo importação de extratos, conversão de moeda, saldos, parcelas, backups protegidos e mais. O app de iPhone é compilado num Mac do GitHub Actions.",
+    "en": "127 automated tests with Playwright and Chromium, covering statement imports, currency conversion, balances, installments, protected backups and more. The iPhone app is built on a GitHub Actions Mac runner."
+  },
+  "metrics": [
+    {
+      "value": "127",
+      "label": {
+        "pt": "testes automatizados",
+        "en": "automated tests"
+      }
+    },
+    {
+      "value": "5",
+      "label": {
+        "pt": "idiomas",
+        "en": "languages"
+      }
+    },
+    {
+      "value": "3",
+      "label": {
+        "pt": "plataformas",
+        "en": "platforms"
+      }
+    },
+    {
+      "value": "600 mil",
+      "label": {
+        "pt": "iterações PBKDF2 no backup",
+        "en": "PBKDF2 iterations per backup"
+      }
+    }
+  ],
+  "learnings": {
+    "pt": "",
+    "en": ""
+  },
+  "links": [
+    {
+      "label": {
+        "pt": "Repositório no GitHub",
+        "en": "GitHub repository"
+      },
+      "url": "https://github.com/NyxPjct/DailyAPP"
+    },
+    {
+      "label": {
+        "pt": "Downloads da versão 1.3",
+        "en": "Version 1.3 downloads"
+      },
+      "url": "https://github.com/NyxPjct/DailyAPP/releases/tag/personal-v1.3.0"
+    }
+  ],
+  "review": [
+    "contribution",
+    "problem"
+  ]
+}
